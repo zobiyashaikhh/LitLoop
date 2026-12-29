@@ -1,0 +1,129 @@
+.navbar {
+  width: 100%;
+  min-height: 88px;
+  padding: 16px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  background-color: var(--color-cream);
+  border-bottom: var(--border-soft);
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+
+  background-color: var(--color-soft-pink);
+  color: var(--color-burgundy);
+  border-radius: 50%;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-burgundy);
+}
+
+.brand-tagline {
+  margin-top: 5px;
+  font-family: var(--font-interface);
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  color: var(--color-antique-brown);
+  text-transform: uppercase;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 11px 15px;
+  border-radius: 30px;
+
+  font-family: var(--font-interface);
+  font-size: 13px;
+  color: var(--color-antique-brown);
+
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: var(--color-soft-pink);
+  color: var(--color-burgundy);
+}
+
+.nav-link.active {
+  background-color: var(--color-burgundy);
+  color: white;
+}
+
+.navbar-decoration {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: var(--color-burgundy);
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 17px;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 15px 4%;
+  }
+
+  .navbar-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .navbar-decoration {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-links {
+    gap: 3px;
+  }
+
+  .nav-link {
+    padding: 9px;
+    font-size: 11px;
+    gap: 4px;
+  }
+
+  .nav-link svg {
+    width: 14px;
+  }
+}

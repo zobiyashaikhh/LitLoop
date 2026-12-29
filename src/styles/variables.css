@@ -1,0 +1,26 @@
+:root {
+  /* Primary colours */
+  --color-cream: #FAF5EC;
+  --color-dusty-rose: #D9A5AC;
+  --color-soft-pink: #F3DDE0;
+  --color-burgundy: #824B58;
+
+  /* Secondary colours */
+  --color-antique-brown: #806650;
+  --color-sage: #A7B19A;
+  --color-dark-ink: #352D2B;
+
+  /* Typography */
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Lora", serif;
+  --font-interface: "DM Sans", sans-serif;
+
+  /* Layout */
+  --page-width: 1280px;
+
+  /* Borders */
+  --border-soft: 1px solid rgba(130, 75, 88, 0.18);
+
+  /* Shadows */
+  --shadow-soft: 0 4px 20px rgba(53, 45, 43, 0.06);
+}
