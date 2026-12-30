@@ -1,0 +1,114 @@
+
+.book-details-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 45px 30px 80px;
+}
+
+.back-to-discover {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-burgundy);
+  text-decoration: none;
+  font-family: var(--font-interface);
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.book-details-content {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.book-details-cover img {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: var(--shadow-soft);
+}
+
+.book-details-information h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 5vw, 55px);
+  color: var(--color-dark-ink);
+  margin: 12px 0;
+}
+
+.book-publication-date {
+  color: var(--color-antique-brown);
+  font-family: var(--font-interface);
+  font-size: 14px;
+}
+
+.book-description,
+.book-subjects {
+  margin-top: 35px;
+}
+
+.book-description h2,
+.book-subjects h2 {
+  font-family: var(--font-heading);
+  font-size: 25px;
+  color: var(--color-burgundy);
+  margin-bottom: 12px;
+}
+
+.book-description p {
+  color: var(--color-antique-brown);
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.book-subject-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.book-subject-list span {
+  background: var(--color-soft-pink);
+  color: var(--color-burgundy);
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-family: var(--font-interface);
+  font-size: 12px;
+}
+
+.book-details-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 40px;
+  color: var(--color-burgundy);
+  font-family: var(--font-interface);
+  font-size: 13px;
+}
+
+.book-details-message {
+  color: var(--color-antique-brown);
+  margin-bottom: 20px;
+}
+
+@media (max-width: 700px) {
+  .book-details-page {
+    padding: 30px 20px 60px;
+  }
+
+  .book-details-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .book-details-cover {
+    text-align: center;
+  }
+
+  .book-details-cover img {
+    max-width: 230px;
+  }
+}

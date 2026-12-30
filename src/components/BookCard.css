@@ -78,3 +78,15 @@
 .add-bookshelf-button:hover {
   background: var(--color-soft-pink);
 }
+.book-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.book-title-link:hover {
+  color: var(--color-burgundy);
+}
+
+.book-cover a {
+  display: block;
+}

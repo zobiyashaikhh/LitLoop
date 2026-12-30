@@ -1,6 +1,9 @@
+
+import { Link } from "react-router-dom";
 import type { Book } from "../types/book";
 import { getBookCover } from "../services/openLibrary";
 import { Heart, Plus } from "lucide-react";
+
 import "./BookCard.css";
 
 interface BookCardProps {
@@ -16,17 +19,21 @@ function BookCard({
 }: BookCardProps) {
   const cover = getBookCover(book.cover_i);
 
+  const detailsLink = `/book?key=${encodeURIComponent(book.key)}`;
+
   return (
     <article className="book-card">
       <div className="book-cover">
-        <img
-          src={cover}
-          alt={`Cover of ${book.title}`}
-          loading="lazy"
-          onError={(event) => {
-            event.currentTarget.src = "/placeholder-book.svg";
-          }}
-        />
+        <Link to={detailsLink}>
+          <img
+            src={cover}
+            alt={`Cover of ${book.title}`}
+            loading="lazy"
+            onError={(event) => {
+              event.currentTarget.src = "/placeholder-book.svg";
+            }}
+          />
+        </Link>
 
         <button
           className="book-action wishlist-action"
@@ -38,7 +45,12 @@ function BookCard({
       </div>
 
       <div className="book-info">
-        <h3>{book.title}</h3>
+        <Link
+          to={detailsLink}
+          className="book-title-link"
+        >
+          <h3>{book.title}</h3>
+        </Link>
 
         <p className="book-author">
           {book.author_name?.[0] ?? "Unknown author"}

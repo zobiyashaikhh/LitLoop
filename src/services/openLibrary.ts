@@ -1,4 +1,9 @@
-import type { Book, OpenLibraryResponse } from "../types/book";
+
+import type {
+  Book,
+  BookDetails,
+  OpenLibraryResponse,
+} from "../types/book";
 
 const API_URL = "https://openlibrary.org/search.json";
 
@@ -33,4 +38,18 @@ export function getBookCover(coverId?: number): string {
   }
 
   return `https://covers.openlibrary.org/b/id/${coverId}-L.jpg`;
+}
+
+export async function getBookDetails(
+  bookKey: string
+): Promise<BookDetails> {
+  const response = await fetch(
+    `https://openlibrary.org${bookKey}.json`
+  );
+
+  if (!response.ok) {
+    throw new Error("Unable to fetch book details.");
+  }
+
+  return response.json();
 }
