@@ -1,13 +1,24 @@
+import { Routes, Route } from "react-router-dom";
+
+import Navbar from "./components/Navbar";
+
+import Home from "./pages/Home";
+import Discover from "./pages/Discover";
+import Bookshelf from "./pages/Bookshelf";
+import Wishlist from "./pages/Wishlist";
+
 function App() {
   return (
-    <div style={{
-      padding: "100px",
-      textAlign: "center",
-      fontSize: "40px",
-      color: "#824B58"
-    }}>
-      Welcome to Litloop ♡
-    </div>
+    <>
+      <Navbar />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/discover" element={<Discover />} />
+        <Route path="/bookshelf" element={<Bookshelf />} />
+        <Route path="/wishlist" element={<Wishlist />} />
+      </Routes>
+    </>
   );
 }
 
