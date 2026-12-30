@@ -1,10 +1,13 @@
+import SavedBooks from "../components/SavedBooks";
+
 function Wishlist() {
   return (
-    <main className="page-container">
-      <p className="eyebrow">STORIES TO LOOK FORWARD TO</p>
-      <h1>My Wishlist</h1>
-      <p>All the books you cannot wait to read.</p>
-    </main>
+    <SavedBooks
+      storageKey="litloop-wishlist"
+      title="Dream Reads"
+      subtitle="All the stories you cannot wait to experience."
+      emptyMessage="Save the books you dream of reading next."
+    />
   );
 }
 

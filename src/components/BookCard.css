@@ -1,0 +1,80 @@
+.book-card {
+  min-width: 0;
+  padding: 12px;
+  background: #fffaf5;
+  border: var(--border-soft);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-soft);
+}
+
+.book-cover {
+  height: 245px;
+  position: relative;
+  overflow: hidden;
+  background: #eee4dc;
+}
+
+.book-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.book-action {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 50%;
+  background: #fffaf5;
+  color: var(--color-burgundy);
+  cursor: pointer;
+}
+
+.book-info {
+  padding-top: 14px;
+}
+
+.book-info h3 {
+  margin-bottom: 6px;
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--color-dark-ink);
+}
+
+.book-author,
+.book-year {
+  margin-bottom: 5px;
+  font-family: var(--font-interface);
+  font-size: 12px;
+  color: var(--color-antique-brown);
+}
+
+.add-bookshelf-button {
+  width: 100%;
+  margin-top: 13px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  border: var(--border-soft);
+  background: transparent;
+  color: var(--color-burgundy);
+  font-family: var(--font-interface);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.add-bookshelf-button:hover {
+  background: var(--color-soft-pink);
+}
